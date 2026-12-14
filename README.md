@@ -25,7 +25,6 @@ An AI-powered web application that researches companies using website crawling, 
 - CSS
 
 
-
 ### Backend
 - FastAPI
 - Python
